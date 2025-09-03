@@ -1,5 +1,8 @@
 <resources>
     <string name="app_name">leksjon2</string>
     <string name="title_activity">BildeAktivitet</string>
+    <string name="change_flag_activity">Change flag activity</string>
+    <string name="avslutt_flag_aktivitet">Avslutt flag aktivitet</string>
+    <string name="bytt_flag">Bytt flag</string>
 
 </resources>
